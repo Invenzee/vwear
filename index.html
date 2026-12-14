@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en" class="iX1fDW_variable hJlnFq_variable">
+<head>
+<meta charset="utf-8">
+<title>VWear</title>
+<meta name="description" content="VWear — browse outfits, try them in the virtual fitting room, and shop fashion, community, and jobs.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light only">
+<link rel="icon" href="/brand/vwear-logo.png">
+<link rel="stylesheet" href="/css/site.css">
+<style>html{color-scheme:light only;background:#fff}.boot{display:grid;place-items:center;min-height:100vh}.boot img{width:170px;height:auto}</style>
+</head>
+<body>
+<div id="root"><div class="boot"><img src="/brand/vwear-logo.png" alt="VWear" width="1132" height="977"></div></div>
+<script>
+(function () {
+  var path = location.pathname.replace(/\/$/, "") || "/";
+  if (path !== "/" && !location.hash) {
+    document.documentElement.dataset.redirect = "1";
+    location.replace("/#" + path.slice(1).replaceAll("/", "--") + location.search);
+  }
+})();
+</script>
+<script type="module" src="/src/main.jsx"></script>
+</body>
+</html>
